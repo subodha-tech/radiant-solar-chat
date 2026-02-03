@@ -11,7 +11,7 @@ export default async function handler(req: Request) {
       "Authorization": `Bearer ${process.env.OPENAI_API_SECRET_KEY}`,
     },
     body: JSON.stringify({
-      workflow: { id: "wf_68df4b13b3588190a09d19288d4610ec0df388c3983f58d1" },
+      workflow: { id: "wf_698165d9a8ac8190963e66dc4feaf7550225be25065eace2" },
       user: "user-" + Math.random().toString(36).substring(7),
     }),
   });
